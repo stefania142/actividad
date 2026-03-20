@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Triángulo - DDA y Bresenham</title>
+</head>
+<body>
+
+  <h2>Graficador de Triángulo</h2>
+
+  <!-- Selector del algoritmo de trazado de líneas -->
+  <p>
+    Algoritmo:
+    <select id="algoritmo">
+      <option value="DDA">DDA</option>
+      <option value="Bresenham">Bresenham</option>
+    </select>
+  </p>
+
+  <!-- Campos de entrada para las coordenadas X e Y de cada punto -->
+  <table>
+    <tr><th></th><th>X</th><th>Y</th></tr>
+    <tr>
+      <td>Punto A</td>
+      <td><input type="number" id="x1" value="100"/></td>
+      <td><input type="number" id="y1" value="300"/></td>
+    </tr>
+    <tr>
+      <td>Punto B</td>
+      <td><input type="number" id="x2" value="300"/></td>
+      <td><input type="number" id="y2" value="50"/></td>
+    </tr>
+    <tr>
+      <td>Punto C</td>
+      <td><input type="number" id="x3" value="500"/></td>
+      <td><input type="number" id="y3" value="300"/></td>
+    </tr>
+  </table>
+
+  <br/>
+  <!-- Botón que ejecuta la función run() del archivo triangle.js -->
+  <button onclick="run()">Dibujar</button>
+
+  <!-- Mensaje que indica si los puntos forman o no un triángulo -->
+  <div id="mensaje">Ingresa coordenadas y presiona Dibujar.</div>
+
+  <!-- Canvas donde se dibujan los ejes y los segmentos -->
+  <canvas id="myCanvas" width="660" height="450" style="border:1px solid black;"></canvas>
+
+  <!-- Archivo JS con los algoritmos DDA y Bresenham -->
+  <script src="6014424.js"></script>
+</body>
+</html>
